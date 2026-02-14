@@ -1,8 +1,12 @@
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
+# Terraform folders (all subdirectories)
+**/.terraform/
+
+# Terraform state files
+**/*.tfstate
+**/*.tfstate.*
+
+# Crash logs
 crash.log
 
-# Optional
-.terraform.lock.hcl
+# Optional (keep if you want)
+**/.terraform.lock.hcl
